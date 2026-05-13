@@ -62,6 +62,10 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'OK', message: 'Hackathon Platform API is running' });
 });
 
+app.get("/test", (req, res) => {
+  res.json({ message: "Backend working" });
+});
+
 const PORT = process.env.PORT || 5000;
 server.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
