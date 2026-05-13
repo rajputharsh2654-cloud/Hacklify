@@ -201,7 +201,7 @@ const Login = () => {
 
   // STEP 1: Check email
   const checkEmail = async () => {
-    const res = await fetch("https://hacklify.onrender.com/api/auth/check-email", {
+    const res = await fetch("https://hacklify.onrender.com/api/apiapi/auth/check-email", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ email: resetEmail }),
@@ -217,7 +217,7 @@ const Login = () => {
   const updatePassword = async () => {
     if (!newPassword) return alert("Enter new password");
 
-    const res = await fetch("https://hacklify.onrender.com/api/auth/update-password", {
+    const res = await fetch("https://hacklify.onrender.com/api/apiapi/auth/update-password", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ email: resetEmail, newPassword }),
